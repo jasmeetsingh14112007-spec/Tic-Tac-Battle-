@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Battle</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- Game heading -->
+        <h1>Tic Tac Battle</h1>
+
+        <p class="subtitle">
+            <span class="connect">Connect</span>
+            <span class="three">3</span>
+            <span class="win">to Win!</span>
+        </p>
+
+        <p class="description">A Fun Game For Two Players</p>
+
+        <!-- Player information -->
+        <div class="players">
+            <p>Player 1: <span class="x">X</span></p>
+            <p>Player 2: <span class="o">O</span></p>
+        </div>
+
+        <!-- Current player message -->
+        <h2 id="message">
+            Player <span class="winner-x">X</span>'s turn
+        </h2>
+
+        <!-- Game board -->
+        <div class="board">
+
+            <button class="column" type="button" aria-label="Column 1">
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+            </button>
+
+            <button class="column" type="button" aria-label="Column 2">
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+            </button>
+
+            <button class="column" type="button" aria-label="Column 3">
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+                <span class="cell"></span>
+            </button>
+
+        </div>
+
+        <!-- Restart button -->
+        <button id="restart" type="button">Restart Game</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

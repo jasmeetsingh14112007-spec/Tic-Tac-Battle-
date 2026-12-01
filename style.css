@@ -1,0 +1,210 @@
+
+/* CSS variables */
+:root {
+    --background-color: #fff8ee;
+    --heading-color: #704735;
+    --board-color: #e8dccb;
+    --cell-color: #fffdf9;
+    --x-color: #d64b55;
+    --o-color: #3979c7;
+    --button-color: #e8a66f;
+    --button-hover: #d58d55;
+}
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+/* Main game container */
+.game-container {
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+}
+
+/* Main heading */
+h1 {
+    color: var(--heading-color);
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.connect,
+.three,
+.win {
+    color: var(--heading-color);
+}
+
+.three {
+    font-size: 28px;
+}
+
+/* Description */
+.description {
+    color: #777777;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* Players information */
+.players {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 18px;
+}
+
+.x {
+    color: var(--x-color);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.o {
+    color: var(--o-color);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* Current player message */
+#message {
+    color: var(--heading-color);
+    font-size: 21px;
+    margin: 25px 0;
+}
+
+.winner-x {
+    color: var(--x-color);
+}
+
+.winner-o {
+    color: var(--o-color);
+}
+
+/* Game board */
+.board {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    background-color: var(--board-color);
+    padding: 10px;
+    border-radius: 12px;
+    width: 100%;
+}
+
+/* Individual columns */
+.column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 6px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    min-width: 0;
+}
+
+/* Individual cells */
+.cell {
+    width: 100%;
+    aspect-ratio: 90 / 75;
+    background-color: var(--cell-color);
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(25px, 7vw, 48px);
+    font-weight: bold;
+    overflow: hidden;
+}
+
+/* X and O colours */
+.cell.x {
+    color: var(--x-color);
+}
+
+.cell.o {
+    color: var(--o-color);
+}
+
+/* Hover effect */
+.column:hover .cell {
+    background-color: #f4eee5;
+}
+
+/* Falling animation */
+.cell.falling {
+    animation: drop-disc 0.5s ease-in;
+}
+
+@keyframes drop-disc {
+
+    from {
+        transform: translateY(-350px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+
+}
+
+/* Restart button */
+#restart {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background-color: var(--button-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#restart:hover {
+    background-color: var(--button-hover);
+}
+
+/* Smaller screens */
+@media (max-width: 450px) {
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .players {
+        gap: 20px;
+    }
+
+    .board {
+        gap: 4px;
+        padding: 7px;
+    }
+
+    .column {
+        gap: 4px;
+    }
+
+    .cell {
+        border-radius: 5px;
+    }
+
+}
